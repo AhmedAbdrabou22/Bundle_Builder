@@ -1,0 +1,146 @@
+{
+  "steps": [
+    { "id": "step-cameras", "categoryId": "cameras", "stepNumber": 1, "title": "Choose your cameras", "icon": "camera" },
+    { "id": "step-plan", "categoryId": "plan", "stepNumber": 2, "title": "Choose your plan", "icon": "shield" },
+    { "id": "step-sensors", "categoryId": "sensors", "stepNumber": 3, "title": "Choose your sensors", "icon": "sensor" },
+    { "id": "step-accessories", "categoryId": "accessories", "stepNumber": 4, "title": "Add extra protection", "icon": "plus" }
+  ],
+  "products": [
+    {
+      "id": "cam-v4",
+      "categoryId": "cameras",
+      "title": "Wyze Cam v4",
+      "description": "The clearest Wyze Cam ever made.",
+      "image": "cam-v4",
+      "learnMoreUrl": "#",
+      "price": 27.98,
+      "compareAtPrice": 35.98,
+      "badge": "Save 22%",
+      "variants": [
+        { "id": "white", "label": "White", "swatch": "#F5F5F2" },
+        { "id": "grey", "label": "Grey", "swatch": "#9B9BA1" },
+        { "id": "black", "label": "Black", "swatch": "#232326" }
+      ]
+    },
+    {
+      "id": "cam-pan-v3",
+      "categoryId": "cameras",
+      "title": "Wyze Cam Pan v3",
+      "description": "360° pan and 180° tilt security camera.",
+      "image": "cam-pan-v3",
+      "learnMoreUrl": "#",
+      "price": 34.98,
+      "compareAtPrice": 39.98,
+      "badge": "Save 12%",
+      "variants": [
+        { "id": "white", "label": "White", "swatch": "#F5F5F2" },
+        { "id": "black", "label": "Black", "swatch": "#232326" }
+      ]
+    },
+    {
+      "id": "cam-floodlight-v2",
+      "categoryId": "cameras",
+      "title": "Wyze Cam Floodlight v2",
+      "description": "2K floodlight camera with a 160° wide angle view for your garage.",
+      "image": "cam-floodlight-v2",
+      "learnMoreUrl": "#",
+      "price": 69.98,
+      "compareAtPrice": 89.98,
+      "badge": "Save 22%",
+      "variants": [
+        { "id": "white", "label": "White", "swatch": "#F5F5F2" },
+        { "id": "black", "label": "Black", "swatch": "#232326" }
+      ]
+    },
+    {
+      "id": "duo-cam-doorbell",
+      "categoryId": "cameras",
+      "title": "Wyze Duo Cam Doorbell",
+      "description": "Two cameras. Two views. Double the porch protection.",
+      "image": "duo-cam-doorbell",
+      "learnMoreUrl": "#",
+      "price": 69.98
+    },
+    {
+      "id": "battery-cam-pro",
+      "categoryId": "cameras",
+      "title": "Wyze Battery Cam Pro",
+      "description": "Protect anywhere. See everything in 2.5K HDR. No power outlet or electrician needed.",
+      "image": "battery-cam-pro",
+      "learnMoreUrl": "#",
+      "price": 89.98,
+      "variants": [
+        { "id": "white", "label": "White", "swatch": "#F5F5F2" },
+        { "id": "black", "label": "Black", "swatch": "#232326" }
+      ]
+    },
+    {
+      "id": "plan-cam-unlimited",
+      "categoryId": "plan",
+      "title": "Cam Unlimited",
+      "description": "Unlimited cloud recording, person/vehicle/pet detection, and 24/7 monitoring for every camera on your account.",
+      "image": "plan-unlimited",
+      "learnMoreUrl": "#",
+      "price": 9.99,
+      "compareAtPrice": 12.99,
+      "pricePerMonth": 9.99,
+      "compareAtPricePerMonth": 12.99,
+      "badge": "Save 23%"
+    },
+    {
+      "id": "plan-cam-basic",
+      "categoryId": "plan",
+      "title": "Cam Basic",
+      "description": "12-hour rolling event history for a single camera. A lighter option if you don't need whole-home coverage.",
+      "image": "plan-basic",
+      "learnMoreUrl": "#",
+      "price": 0,
+      "pricePerMonth": 0
+    },
+    {
+      "id": "sense-motion-sensor",
+      "categoryId": "sensors",
+      "title": "Wyze Sense Motion Sensor",
+      "description": "Detects movement in any room and alerts you the moment something stirs.",
+      "image": "motion-sensor",
+      "learnMoreUrl": "#",
+      "price": 29.99
+    },
+    {
+      "id": "sense-hub",
+      "categoryId": "sensors",
+      "title": "Wyze Sense Hub (Required)",
+      "description": "The brain of your sensor network. Required to connect sensors to the app.",
+      "image": "sense-hub",
+      "learnMoreUrl": "#",
+      "price": 0,
+      "compareAtPrice": 29.92,
+      "badge": "FREE with sensors",
+      "minQuantity": 1,
+      "required": true
+    },
+    {
+      "id": "microsd-256",
+      "categoryId": "accessories",
+      "title": "Wyze MicroSD Card (256GB)",
+      "description": "Local backup storage for continuous recording, no subscription required.",
+      "image": "microsd",
+      "learnMoreUrl": "#",
+      "price": 20.98
+    }
+  ],
+  "seedSelections": {
+    "cam-v4": { "activeVariantId": "white", "variants": { "white": 1, "grey": 0, "black": 0 } },
+    "cam-pan-v3": { "activeVariantId": "black", "variants": { "white": 0, "black": 2 } },
+    "cam-floodlight-v2": { "activeVariantId": "white", "variants": { "white": 0, "black": 0 } },
+    "duo-cam-doorbell": { "activeVariantId": "default", "variants": { "default": 0 } },
+    "battery-cam-pro": { "activeVariantId": "white", "variants": { "white": 0, "black": 0 } },
+    "plan-cam-unlimited": { "activeVariantId": "default", "variants": { "default": 1 } },
+    "plan-cam-basic": { "activeVariantId": "default", "variants": { "default": 0 } },
+    "sense-motion-sensor": { "activeVariantId": "default", "variants": { "default": 2 } },
+    "sense-hub": { "activeVariantId": "default", "variants": { "default": 1 } },
+    "microsd-256": { "activeVariantId": "default", "variants": { "default": 2 } }
+  },
+  "seedOpenStepId": "step-cameras",
+  "seedPlanProductId": "plan-cam-unlimited"
+}
